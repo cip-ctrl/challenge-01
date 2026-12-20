@@ -16,3 +16,4 @@ Bu proje, üretim hatları ve pompa sistemlerinde kullanılan endüstriyel motor
 ```bash
 bash takimlar/AnkaraEdgeAI/degerlendir.sh
 ```
+https://youtu.be/LT3xgot2F7s
